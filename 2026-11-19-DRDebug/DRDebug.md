@@ -21,10 +21,10 @@
 - [ ] Related Works（PDF p. 2）
 - [x] The AscendC Debug Challenge（PDF pp. 2–3）
 - [x] System Design（PDF pp. 4–5，配合 Figure 1 和 Figure 2，分别在 pp. 3、6）
-- [ ] Experimental Setup（PDF p. 5）
-- [ ] RQ1–RQ2 · Debug vs. Regenerate（PDF pp. 5–6，Tables 2–3 在 p. 5）
-- [ ] RQ3 · CANNBot Precision-Debug 对比（PDF p. 6，Table 4 在 p. 7）
-- [ ] RQ4 · Ablation Study（PDF pp. 6–7，Table 5 在 p. 7）
+- [x] Experimental Setup（PDF p. 5）
+- [x] RQ1–RQ2 · Debug vs. Regenerate（PDF pp. 5–6，Tables 2–3 在 p. 5）
+- [x] RQ3 · CANNBot Precision-Debug 对比（PDF p. 6，Table 4 在 p. 7）
+- [x] RQ4 · Ablation Study（PDF pp. 6–7，Table 5 在 p. 7）
 - [ ] Conclusion（PDF p. 7）
 - [ ] 附录 S1–S9（PDF pp. 9–18，按需）
 - [ ] 我的总结与复述
